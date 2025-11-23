@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Outputs
+outputs/
+*.mp4
+*.avi
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Data files
+data/*
